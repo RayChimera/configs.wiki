@@ -22,4 +22,26 @@ Look at the navbar to the right and do each after another
 
 > Check if it works as intended (the configs should update themselves in the repo)
 
-* [ ] Turn it into a *Ansible* or at least a *bash* script
+* [X] Turn it into a *Ansible* or at least a *bash* script
+
+> WIP
+
+### Prerequisites for Ansible Way (tm)
+
+1. Make sure Python is installed (example for Debian derivatives, use `dnf` for Fedora/RHEL etc)
+
+    ``` Bash
+    sudo apt install python
+    ```
+
+1. Install Ansible (*not* `ansible-core`)
+
+    ``` Bash
+    sudo apt install ansible
+    ```
+
+1. You are ready to run playbooks now! (you can setup your inventory etc but it's not required if you are configuring `localhost`). All of the playbooks are in the `playbooks` folder. For example:
+
+    ``` Bash
+    ansible-playbook playbooks/basic.yml
+    ```
