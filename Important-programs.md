@@ -1,4 +1,4 @@
-# Installing important non-directly coding-related programs
+> Installing important non-directly coding-related programs
 
 ## Firefox
 
