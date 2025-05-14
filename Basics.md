@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Assuming *Debian* and derivatives: #TODO
+Assuming *Debian* and derivatives: #TODO add other distro guides
 
 1. Install prerequisites
 
@@ -71,7 +71,7 @@ Assuming *Debian* and derivatives: #TODO
     sudo apt install fish
     ```
 
-    > #TODO
+    > #TODO *fish* configs
 
 ### Continue with setting up shell
 
