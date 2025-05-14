@@ -1,6 +1,10 @@
-# Chimera's linux distro configs for new installations
+> Chimera's linux distro configs for new installations
 
 ## Informational
+
+### Navigation
+
+Look at the navbar to the right and do each after another
 
 ### Common shortcuts
 
