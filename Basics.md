@@ -36,7 +36,7 @@ Assuming *Debian* and derivatives: #TODO
 
 2. Now choose between *zsh* and *fish* (checkmark shows default)
 
-### :white_check_mark: *zsh*
+### *zsh* :white_check_mark:
 
 1. [Install](https://ohmyz.sh/#install) *oh-my-zsh* with *curl*:
 
