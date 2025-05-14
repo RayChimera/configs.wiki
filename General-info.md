@@ -24,6 +24,7 @@ Chimera's linux distro configs for new installations
 
 * [ ] Turn it into a *Ansible* or at least a *bash* script
 
+[Basics](/basics)
 ## Basics
 
 ### Prerequisites
