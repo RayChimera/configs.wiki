@@ -1,6 +1,4 @@
-## Basics
-
-### Prerequisites
+## Prerequisites
 
 Assuming *Debian* and derivatives: #TODO
 
@@ -31,14 +29,14 @@ Assuming *Debian* and derivatives: #TODO
 
 1. Following commands assume you are running them from `~/Projects/configs`
 
-### Shell
+## Shell
 
 1. Install a shell (*zsh*/*fish*). Assuming *Debian*/*Ubuntu*:
 ```sudo apt install zsh fish```
 
 2. Now choose between *zsh* and *fish* (checkmark shows default)
 
-#### :white_check_mark: *zsh*
+### :white_check_mark: *zsh*
 
 1. [Install](https://ohmyz.sh/#install) *oh-my-zsh* with *curl*:
 
@@ -65,7 +63,7 @@ Assuming *Debian* and derivatives: #TODO
     ln -s ~/Projects/configs/configs/zsh/.p10k.zsh ~/.p10k.zsh
     ```
 
-#### *fish*
+### *fish*
 
 1. Install fish:
 
@@ -75,7 +73,7 @@ Assuming *Debian* and derivatives: #TODO
 
     > #TODO
 
-#### Continue with setting up shell
+### Continue with setting up shell
 
 1. Get all shells paths:
 ```cat /etc/shells```
@@ -85,7 +83,7 @@ Assuming *Debian* and derivatives: #TODO
 * For *zsh*: `chsh -s /bin/zsh chimera`
 * For *fish*: `chsh -s /usr/bin/fish chimera`
 
-### Helix
+## Helix
 
 > Helix usage manual is [here](https://docs.helix-editor.com/usage.html)
 
@@ -104,7 +102,7 @@ Assuming *Debian* and derivatives: #TODO
     ln -s ~/Projects/configs/configs/helix ~/.config/helix     
     ```
 
-### VSCode
+## VSCode
 
 > Don't forget to choose an appropriate profile in VSCode! Configs are synchronized via *GitHub* profile, *NOT* *Microsoft* one
 
@@ -123,7 +121,7 @@ Assuming *Debian* and derivatives: #TODO
     sudo apt update && sudo apt install code
     ```
 
-### 1Password
+## 1Password
 
 > #TODO Check if this way of porting configs work at all
 
@@ -149,60 +147,3 @@ Assuming *Debian* and derivatives: #TODO
     ``` Bash
     ln -s ~/Projects/configs/configs/1Password/settings.json ~/.config/1Password/settings/settings.json
     ```
-
-## Installing important non-directly coding-related programs
-
-### Firefox
-
-> Configs are synchronized automatically
-
-1. [Add](https://support.mozilla.org/en-US/kb/install-firefox-linux#w_install-firefox-deb-package-for-debian-based-distributions-recommended) the repo:
-
-    ``` Bash
-    sudo install -d -m 0755 /etc/apt/keyrings
-    wget -q https://packages.mozilla.org/apt/repo-signing-key.gpg -O- | sudo tee /etc/apt/keyrings/packages.mozilla.org.asc > /dev/null
-    gpg -n -q --import --import-options import-show /etc/apt/keyrings/packages.mozilla.org.asc | awk '/pub/{getline; gsub(/^ +| +$/,""); if($0 == "35BAA0B33E9EB396F59CA838C0BA5CE6DC6315A3") print "\nThe key fingerprint matches ("$0").\n"; else print "\nVerification failed: the fingerprint ("$0") does not match the expected one.\n"}'
-    echo "deb [signed-by=/etc/apt/keyrings/packages.mozilla.org.asc] https://packages.mozilla.org/apt mozilla main" | sudo tee -a /etc/apt/sources.list.d/mozilla.list > /dev/null
-    echo '
-    Package: *
-    Pin: origin packages.mozilla.org
-    Pin-Priority: 1000
-    ' | sudo tee /etc/apt/preferences.d/mozilla
-    ```
-
-1. Install Firefox
-
-    ``` Bash
-    sudo apt update && sudo apt install firefox
-    ```
-
-### Telegram
-
-> Settings sync #TODO (is it even needed?)
-
-1. Install via Flatpak
-
-    ``` Bash
-    flatpak install flathub org.telegram.desktop
-    ```
-
-### Spotify
-
-> Not officially available in Russia, so I had to use [OMGUbuntu](https://www.omglinux.com/how-to-install-spotify-on-linux/). Configs sync is not required
-
-1. Install the repo
-
-    ``` Bash
-    curl -sS https://download.spotify.com/debian/pubkey_C85668DF69375001.gpg | sudo gpg --dearmor --yes -o /etc/apt/trusted.gpg.d/spotify.gpg
-    echo "deb <http://repository.spotify.com> stable non-free" | sudo tee /etc/apt/sources.list.d/spotify.list
-    ```
-
-2. Install Spotify
-
-    ``` Bash
-    sudo apt update && sudo apt install spotify-client
-    ```
-
-## Russia-specific
-
-> #TODO HideMyName VPN
