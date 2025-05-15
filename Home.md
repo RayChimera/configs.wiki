@@ -18,13 +18,7 @@ Look at the navbar to the right and do each after another
 
 ### Ideas for improvement
 
-* [x] Make symlinks to configs in the repo instead of copying files for easier sync between computers in the future
-
-> Check if it works as intended (the configs should update themselves in the repo)
-
-* [X] Turn it into a *Ansible* or at least a *bash* script
-
-> WIP
+* No at the moment
 
 ### Prerequisites for Ansible Way (tm)
 
@@ -43,5 +37,5 @@ Look at the navbar to the right and do each after another
 1. You are ready to run playbooks now! (you can setup your inventory etc but it's not required if you are configuring `localhost`). All of the playbooks are in the `playbooks` folder. For example:
 
     ``` Bash
-    ansible-playbook playbooks/basic.yml
+    ansible-playbook playbooks/setup.yml
     ```
