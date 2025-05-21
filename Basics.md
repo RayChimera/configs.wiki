@@ -65,13 +65,29 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 
 ### *fish*
 
-1. Install fish:
+1. Install *fish*:
 
     ``` Bash
     sudo apt install fish
     ```
 
-    > #TODO *fish* configs
+1. Download & install *Fisher*:
+
+    ``` Bash
+    curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | fisher install jorgebucaran/fisher
+    ```
+
+1. Install Tide
+
+    ``` Bash
+    fisher install IlanCosman/tide@v6
+    ```
+
+1. Configure Tide
+
+    ``` Bash
+    tide configure --auto --style=Rainbow --prompt_colors='True color' --show_time='24-hour format' --rainbow_prompt_separators=Round --powerline_prompt_heads=Round --powerline_prompt_tails=Round --powerline_prompt_style='Two lines, character and frame' --prompt_connection=Dotted --powerline_right_prompt_frame=No --prompt_connection_andor_frame_color=Lightest --prompt_spacing=Sparse --icons='Many icons' --transient=No
+    ```
 
 ### Continue with setting up shell
 
