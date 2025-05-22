@@ -85,7 +85,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 
 1. Configure Tide
 
-    Run script from `configs/fish/tide-config.sh`, it will set up the neccessary environment
+    Run script from `configs/fish/tide-config.sh`, it will set up the necessary environment
 
 ### Continue with setting up shell
 
