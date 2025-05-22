@@ -85,7 +85,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 
 1. Configure Tide
 
-    Run script from `configs/fish/tide-config.sh`, it will set up the necessary environment
+    Run script from `scripts/tide-config.sh`, it will set up the necessary environment
 
 ### Continue with setting up shell
 
@@ -122,12 +122,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 
 1. [Add](https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux) the repo:
 
-    ``` Bash
-    wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
-    sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
-    echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" |sudo tee /etc/apt/sources.list.d/vscode.list > /dev/null
-    rm -f packages.microsoft.gpg
-    ```
+    Run script from `scripts/vscode-repo.sh`, it will set up the repo
 
 1. Install VSCode:
 
@@ -139,14 +134,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 
 1. [Add](https://support.1password.com/install-linux/#debian-or-ubuntu) the repository
 
-    ``` Bash
-    curl -sS https://downloads.1password.com/linux/keys/1password.asc | sudo gpg --dearmor --output /usr/share/keyrings/1password-archive-keyring.gpg
-    echo 'deb [arch=amd64 signed-by=/usr/share/keyrings/1password-archive-keyring.gpg] https://downloads.1password.com/linux/debian/amd64 stable main' | sudo tee /etc/apt/sources.list.d/1password.list
-    sudo mkdir -p /etc/debsig/policies/AC2D62742012EA22/
-    curl -sS <https://downloads.1password.com/linux/debian/debsig/1password.pol> | sudo tee /etc/debsig/policies/AC2D62742012EA22/1password.pol
-    sudo mkdir -p /usr/share/debsig/keyrings/AC2D62742012EA22
-    curl -sS <https://downloads.1password.com/linux/keys/1password.asc> | sudo gpg --dearmor --output /usr/share/debsig/keyrings/AC2D62742012EA22/debsig.gpg
-    ```
+    Run script from `scripts/1password-repo.sh`, it will set up the repo
 
 1. Install *1Password*
 
