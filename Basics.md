@@ -36,7 +36,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 
 2. Now choose between *zsh* and *fish* (checkmark shows default)
 
-### *zsh* :white_check_mark:
+### *zsh*
 
 1. [Install](https://ohmyz.sh/#install) *oh-my-zsh* with *curl*:
 
@@ -63,7 +63,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
     ln -s ~/Projects/configs/configs/zsh/.p10k.zsh ~/.p10k.zsh
     ```
 
-### *fish*
+### *fish* :white_check_mark:
 
 1. Install *fish*:
 
@@ -139,8 +139,6 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 
 ## 1Password
 
-> #TODO Check if this way of porting configs work at all
-
 1. [Add](https://support.1password.com/install-linux/#debian-or-ubuntu) the repository
 
     ``` Bash
@@ -158,8 +156,8 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
     sudo apt update && sudo apt install 1password
     ```
 
-1. Make a symlink to configs
+<!-- 1. Make a symlink to configs
 
     ``` Bash
     ln -s ~/Projects/configs/configs/1Password/settings.json ~/.config/1Password/settings/settings.json
-    ```
+    ``` -->
