@@ -26,8 +26,6 @@
 
 ## Telegram
 
-> Settings sync #TODO (is it even needed?)
-
 1. Install via Flatpak
 
     ``` Bash
