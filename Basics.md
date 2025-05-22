@@ -34,7 +34,9 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 1. Install a shell (*zsh*/*fish*). Assuming *Debian*/*Ubuntu*:
 ```sudo apt install zsh fish```
 
-2. Now choose between *zsh* and *fish* (checkmark shows default)
+1. [Install FiraCode font](https://github.com/ryanoasis/nerd-fonts/releases/download/v3.4.0/FiraCode.zip)
+
+1. Now choose between *zsh* and *fish* (checkmark shows default)
 
 ### *zsh*
 
@@ -50,7 +52,6 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
     ln -s ~/Projects/configs/configs/zsh/.zshrc ~/.zshrc
     ```
 
-1. [Install fonts](https://github.com/romkatv/powerlevel10k#meslo-nerd-font-patched-for-powerlevel10k)
 1. Install *Powerlevel10k*
 
     ``` Bash
