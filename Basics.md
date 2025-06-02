@@ -75,7 +75,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 1. Download & install *Fisher*:
 
     ``` Bash
-    curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | fisher install jorgebucaran/fisher
+    curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher install jorgebucaran/fisher
     ```
 
 1. Install Tide
