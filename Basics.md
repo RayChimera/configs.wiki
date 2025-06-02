@@ -18,7 +18,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
 1. Make `~/Projects`
 
     ``` Bash
-    mkdir ~/Projects
+    mkdir ~/Projects && cd ~/Projects
     ```
 
 1. Clone this repo there
