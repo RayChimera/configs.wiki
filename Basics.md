@@ -72,7 +72,7 @@ Assuming *Debian* and derivatives: #TODO add other distro guides
     sudo apt install fish
     ```
 
-1. Download & install *Fisher*:
+1. Download & install *Fisher* (run from `fish` itself, `bash` will complain about the wrong syntax):
 
     ``` Bash
     curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher install jorgebucaran/fisher
